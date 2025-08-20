@@ -1,0 +1,21 @@
+{
+    "browser": {
+        "headless": false,
+        "chrome_path": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "chrome_profile_path": "C:\\Users\\itsro\\AppData\\Local\\Google\\Chrome\\User Data\\Default"
+    },
+    "proxy": {
+        "username": "",
+        "password": "",
+        "host": "",
+        "port": ""
+    },
+    "file": {
+        "input_file_path": "C:\\Users\\itsro\\OneDrive\\Desktop\\fb-dm-automation\\Dental Clinics.xlsx",
+        "data_column": 3
+    },
+    "profile_delay": 5000,
+    "max_post_scrolls": 10,
+    "scroll_delay": 1000,
+    "auto_update_cookies": false
+}
